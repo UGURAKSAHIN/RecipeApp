@@ -115,8 +115,3 @@ Recipe App SaaS can be positioned as:
 * A subscription-based recipe platform
 * A niche food-tech startup MVP
 * A scalable SaaS product for content creators
-
-
-## 📄 License
-
-MIT License
